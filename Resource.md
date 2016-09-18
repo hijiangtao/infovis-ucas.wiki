@@ -1,6 +1,4 @@
-## D3 Resources
-
-### IDE
+## IDE
 
 - Microsoft Notepad
 - [**Sublime Text**](https://www.sublimetext.com/): A sophisticated text editor for code, markup and prose
@@ -9,6 +7,8 @@
 - [Eclipse](https://eclipse.org/): Eclipse IDE for JavaScript Web Developers
 - [Atom](https://atom.io/): A hackable text editor
 - [Notepad++](https://notepad-plus-plus.org/): A free source code editor
+
+## D3 and Related Resources
 
 ### Websites and books
 
@@ -21,3 +21,10 @@
 - BOOK: 精通D3.js：交互式数据可视化高级编程, 吕之华
 - BOOK: 大数据丛书：数据可视化, 陈为，沈则潜，陶煜波 等著
 - BOOK: JavaScript高级程序设计（第3版） / Professional JavaScript for Web Developers 3rd Edition
+
+## Other Visualization Tools
+
+- [Tableau](http://www.tableau.com/): Tableau Software is an American computer software company headquartered in Seattle, Washington. It produces a family of interactive data visualization products focused on business intelligence.
+- [Leaflet](http://leafletjs.com/): An open-source JavaScript library for mobile-friendly interactive maps.
+- [Echarts](http://echarts.baidu.com/index.html): ECharts，一个纯 Javascript 的图表库，可以流畅的运行在 PC 和移动设备上，兼容当前绝大部分浏览器（IE8/9/10/11，Chrome，Firefox，Safari等），底层依赖轻量级的 Canvas 类库 ZRender，提供直观，生动，可交互，可高度个性化定制的数据可视化图表。
+- [G2](https://g2.alipay.com/): The Grammar of Graphics, 一套属于 DT 时代的图形语法
