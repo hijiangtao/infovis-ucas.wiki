@@ -1,4 +1,5 @@
-### [[Home|home]]
-### [[Resource|Resource]]
+### [[Home]]
+### [[Resource]]
 * [IDE](https://github.com/ISCAS-VIS/infovis-ucas/wiki/Resource#ide)
-* [Websites and books](https://github.com/ISCAS-VIS/infovis-ucas/wiki/Resource#websites-and-books)
+* [D3 and Related Resources](https://github.com/ISCAS-VIS/infovis-ucas/wiki/Resource#d3-and-related-resources)
+* [Other Visualization Techniques](https://github.com/ISCAS-VIS/infovis-ucas/wiki/Resource#other-visualization-techniques)
