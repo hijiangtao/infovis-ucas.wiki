@@ -22,7 +22,7 @@
 - BOOK: 大数据丛书：数据可视化, 陈为，沈则潜，陶煜波 等著
 - BOOK: JavaScript高级程序设计（第3版） / Professional JavaScript for Web Developers 3rd Edition
 
-## Other Visualization Tools
+## Other Visualization Techniques
 
 - [Tableau](http://www.tableau.com/): Tableau Software is an American computer software company headquartered in Seattle, Washington. It produces a family of interactive data visualization products focused on business intelligence.
 - [Leaflet](http://leafletjs.com/): An open-source JavaScript library for mobile-friendly interactive maps.
