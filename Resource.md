@@ -1,0 +1,23 @@
+## D3 Resources
+
+### IDE
+
+- Microsoft Notepad
+- [**Sublime Text**](https://www.sublimetext.com/): A sophisticated text editor for code, markup and prose
+- [**Webstorm**](https://www.jetbrains.com/webstorm/): The smartest JavaScript IDE
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/?fromMenu): Capable and Ergonomic Java * IDE
+- [Eclipse](https://eclipse.org/): Eclipse IDE for JavaScript Web Developers
+- [Atom](https://atom.io/): A hackable text editor
+- [Notepad++](https://notepad-plus-plus.org/): A free source code editor
+
+### Websites and books
+
+- [D3 WIKI](https://github.com/d3/d3/wiki)
+- [D3 API Reference](https://github.com/d3/d3/blob/master/API.md)
+- [D3 Gallery](https://github.com/d3/d3/wiki/Gallery)
+- [Mike's Blog](http://bost.ocks.org/mike/)
+- [Tutorials](https://github.com/d3/d3/wiki/Tutorials)
+- BOOK: Getting Started with D3, Mike Dewar, O'Reilly Media, June 2012
+- BOOK: 精通D3.js：交互式数据可视化高级编程, 吕之华
+- BOOK: 大数据丛书：数据可视化, 陈为，沈则潜，陶煜波 等著
+- BOOK: JavaScript高级程序设计（第3版） / Professional JavaScript for Web Developers 3rd Edition
