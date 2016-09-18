@@ -17,10 +17,10 @@
 - [D3 Gallery](https://github.com/d3/d3/wiki/Gallery)
 - [Mike's Blog](http://bost.ocks.org/mike/)
 - [Tutorials](https://github.com/d3/d3/wiki/Tutorials)
-- BOOK: Getting Started with D3, Mike Dewar, O'Reilly Media, June 2012
-- BOOK: 精通D3.js：交互式数据可视化高级编程, 吕之华
-- BOOK: 大数据丛书：数据可视化, 陈为，沈则潜，陶煜波 等著
-- BOOK: JavaScript高级程序设计（第3版） / Professional JavaScript for Web Developers 3rd Edition
+- [Getting Started with D3](https://book.douban.com/subject/10877588/), Mike Dewar, O'Reilly Media, June 2012
+- [精通D3.js：交互式数据可视化高级编程](https://book.douban.com/subject/26599680/), 吕之华
+- [数据可视化](https://book.douban.com/subject/25760272/), 陈为，沈则潜，陶煜波 等著
+- [JavaScript高级程序设计（第3版）](https://book.douban.com/subject/10546125/) / English Version [Professional JavaScript for Web Developers 3rd Edition](https://book.douban.com/subject/7157249/)
 
 ## Other Visualization Techniques
 
